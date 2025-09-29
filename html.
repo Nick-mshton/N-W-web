@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About N&W</title>
+</head>
+<body>
+  <h1>About N&W</h1>
+  <p>N&W is a new website project built from scratch with HTML.</p>
+  <a href="index.html">Go Back Home</a>
+</body>
+</html>
